@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.Dtos.RangePointsPairs" Version="11.0.92" />
-        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1069" />
+        <PackageReference Include="Soenneker.Utils.AutoBogus" Version="11.0.1073" />
     </ItemGroup>
 </Project>
